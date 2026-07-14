@@ -4,13 +4,13 @@ A cute, custom version of Connect 4 — built from scratch in Python using Pygam
 
 Built independently as coursework for BSc Creative Robotics at UAL.
 
-![Game screenshot](images/vanilla_donut.png)
+![Game screenshot](images/pic.png)
 
 ## About
 
 Connect 4 was first trademarked in 1974 and has been played worldwide since, often described as a blend of vertical checkers and tic-tac-toe. This version keeps the classic 7×6 board and rules, but reimagines the visuals: vanilla and chocolate donuts replace the usual red-and-yellow discs, set against a soft pink colour palette inspired by Gen Z design trends (Phia, Glossier).
 
-I built this because Connect 4 has always been a game I play with my family, and I don't currently have my physical set — this digital version lets me play it with friends anytime, styled the way I actually like.
+I built this because Connect 4 has always been a game I play with my family, and I don't currently have my physical set — this digital version lets me play it withgit add pic.png README.md friends anytime, styled the way I actually like.
 
 ## Rules
 
